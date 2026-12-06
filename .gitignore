@@ -62,6 +62,7 @@ key.properties
 *.iws
 .idea/
 .vscode/
+.TODO.md
 
 # ==========================================
 # Miscellaneous & OS Files

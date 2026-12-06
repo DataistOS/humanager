@@ -1,5 +1,15 @@
 # Changelog
 
+## [0.2.1] - 2026-12-06
+
+### Added
+- Added `CONTRIBUTING.md` with contribution workflow, branch/commit conventions, and testing guidelines.
+
+### Changed
+- Updated `UpupaBridgeService` (`lib/core/services/upupa_bridge_service.dart`) to use an initializing formal (`this.baseUrl`) and pass `dart analyze`.
+- Updated `test/widget_test.dart` to target `HuMaNagerApp` and verify the explorer screen title.
+- Updated `README.md`, `.gitignore`, `pubspec.yaml`, and bumped `VERSION` to `0.2.1`.
+
 ## [0.2.0] - 2026-11-24
 
 ### Added

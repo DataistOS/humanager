@@ -9,9 +9,8 @@ class UpupaBridgeService {
   final UpupaClient client;
   final String baseUrl;
 
-  UpupaBridgeService({String baseUrl = defaultBaseUrl, AuthStore? authStore})
-    : baseUrl = baseUrl,
-      client = UpupaClient(baseUrl, authStore: authStore);
+  UpupaBridgeService({this.baseUrl = defaultBaseUrl, AuthStore? authStore})
+    : client = UpupaClient(baseUrl, authStore: authStore);
 
   Future<List<Record>> fetchRecords(
     String collectionName, {
